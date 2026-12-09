@@ -31,7 +31,7 @@ html {
 /* Configuración Body y barra de navegación */
 
 body {
-  min-width: 320px;
+  min-width: 200px;
   background: var(--Blanco);
   color: var(--Azulpetróleo);
   font-family: "Asul", serif;
@@ -281,3 +281,143 @@ font-size: 35px;
 .carousel-dot.active {
   background:rgba(23, 22, 22, 0.2);
 }
+
+/* FOOTER */
+
+.footer-Dermanova {
+  background: var(--Blanco);
+  color: var(--Azulpetróleo);
+  padding: 2rem 0 1rem;
+  margin-top: 4rem;
+  font-family: "Indie Flower", 'cursive';
+}
+
+
+.footer-grid {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: flex-start;
+  padding: 3rem 0 2rem;
+  gap: 2rem;
+  border-bottom: 1px solid rgba(122, 79, 217, 0.1);
+}
+
+
+.footer-logo img {
+width: 240px;
+  height: auto;
+  object-fit: contain;
+  display: block;
+  margin: 0 auto 32px;
+  border: none;
+  box-shadow: none;
+  background: none;
+}
+
+
+.footer-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 3rem;
+}
+
+
+.footer-col h4 {
+  font-size: 0.85rem;
+  letter-spacing: 1px;
+  font-weight: 700;
+  color: var(--Azulpetróleo);
+  margin-bottom: 0.7rem;
+  text-transform: uppercase;
+}
+
+
+.footer-col ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+
+.footer-col li {
+  margin-bottom: 0.3rem;
+}
+
+
+.footer-col a {
+  color: #264653;
+  text-decoration: none;
+  transition: color 0.2s;
+}
+
+
+.footer-col a:hover {
+  color: var(--verdeazulado);
+}
+
+
+.footer-social {
+  padding: 1.5rem 0;
+}
+
+
+.social-icons {
+  display: flex;
+  justify-content: center;
+  gap: 1.2rem;
+}
+
+
+.social-icons a {
+  color: var(--violet);
+  border: 1.5px solid var(--violet);
+  width: 36px;
+  height: 36px;
+  border-radius: 8px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.25s ease;
+}
+
+
+.social-icons a:hover {
+  border-color: (var(--Azulpetróleo));
+  color: var(--verdeazulado);
+  background: rgba(255, 107, 60, 0.1);
+  transform: scale(1.05);
+}
+
+
+.footer-bottom {
+  border-top: 1px solid rgba(122, 79, 217, 0.1);
+  text-align: center;
+  padding: 1rem 0;
+  font-size: 0.85rem;
+  color: #ccc;
+  background: var(--Azulpetróleo);
+}
+
+
+/* Responsive */
+@media (max-width: 768px) {
+  .footer-grid {
+    flex-direction:column;
+    text-align:center;
+    align-items:center;
+  }
+}
+
+
+
+
+  .footer-links {
+    align-items:center;
+    gap:1.5rem;
+  }
+  
+  .footer-col h4 {
+    margin-bottom:0.3rem;
+ 
+  }
